@@ -1,0 +1,38 @@
+{
+  "data": {
+    "layout-restorer:data": {
+      "main": {
+        "dock": {
+          "type": "tab-area",
+          "currentIndex": 0,
+          "widgets": []
+        }
+      },
+      "left": {
+        "collapsed": false,
+        "widgets": ["filebrowser"]
+      },
+      "right": {
+        "collapsed": false,
+        "widgets": ["terminal"]
+      }
+    },
+    "file-browser-filebrowser:cwd": {
+      "path": "/notebooks"
+    },
+    "terminal:terminals": {
+      "terminals": [
+        {
+          "name": "terminal",
+          "cwd": "/workspace"
+        }
+      ]
+    },
+    "@jupyterlab/apputils-extension:themes": {
+      "theme": "JupyterLab Dark"
+    }
+  },
+  "metadata": {
+    "id": "default"
+  }
+}

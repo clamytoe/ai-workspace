@@ -1,0 +1,45 @@
+# Ignore all notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary files created by Jupyter
+*.nbconvert.ipynb
+*.pyc
+*~
+
+# Ignore large notebook outputs (optional but recommended)
+# Uncomment if you want to enforce clean notebooks
+# *.ipynb
+
+# Allow this README to stay in Git
+!README.md
+
+# Allow subdirectories to exist (but ignore their contents by default)
+!*/
+
+# Ignore data or artifacts accidentally placed here
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mp3
+*.wav
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pickle
+*.pkl
+*.joblib
+
+# Prevent accidental commits of anything else

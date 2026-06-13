@@ -1,0 +1,33 @@
+services:
+  ai-workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-workspace
+    restart: unless-stopped
+
+    # Enable GPU access
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+
+    # Or for Docker Desktop / local NVIDIA runtime:
+    # runtime: nvidia
+    # environment:
+    #   - NVIDIA_VISIBLE_DEVICES=all
+    #   - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+
+    ports:
+      - "8000:8000"   # FastAPI
+      - "8888:8888"   # Jupyter
+      - "6006:6006"   # TensorBoard
+
+    volumes:
+      - ./:/workspace
+
+    environment:
+      - JUPYTER_TOKEN=dev
+      - PYTHONPATH=/workspace
+      - PYTHONUNBUFFERED=1

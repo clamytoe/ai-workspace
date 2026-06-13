@@ -1,0 +1,13 @@
+# Ignore editor backup files
+*~
+*.bak
+*.swp
+*.swm
+*.tmp
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Keep everything else
+!README.md

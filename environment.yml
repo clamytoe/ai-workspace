@@ -1,0 +1,84 @@
+name: base
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  # --- Core Python ---
+  - python=3.11
+  - pip
+
+  # --- Data Science & ML Stack ---
+  - numpy
+  - pandas
+  - polars
+  - scipy
+  - scikit-learn
+  - seaborn
+  - statsmodels
+  - matplotlib
+  - pillow
+  - h5py
+  - pyyaml
+  - tqdm
+
+  # --- NLP / Transformers ---
+  - transformers
+  - datasets
+  - nltk
+
+  # --- Computer Vision ---
+  - opencv
+  - imutils
+
+  # --- Distributed / Parallel ---
+  - dask
+
+  # --- Web Scraping / HTTP ---
+  - beautifulsoup4
+  - requests
+
+  # --- Documentation ---
+  - sphinx
+  - sphinx-autobuild
+
+  # --- PDF / Document Processing ---
+  - pypdf
+
+  # --- Jupyter ---
+  - jupyterlab
+  - notebook
+  - ipykernel
+
+  # --- Browser Automation ---
+  - pyppeteer
+
+  # --- PyTorch GPU (CUDA 12.4) ---
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+
+  # --- FastAPI / Web Backend ---
+  - fastapi
+  - uvicorn
+  - orjson
+  - python-dotenv
+
+  # --- Developer Tools ---
+  - black
+  - ruff
+  - mypy
+  - pytest
+  - faker
+  - rich
+  - pandoc
+
+  # --- Pre-commit ---
+  - pre-commit
+
+  # --- Pip-only packages ---
+  - pip:
+      - tensorflow[and-cuda]
+      - tensorboard

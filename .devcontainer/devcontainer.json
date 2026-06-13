@@ -1,0 +1,45 @@
+{
+  "name": "AI Workspace",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "ai-workspace",
+  "workspaceFolder": "/workspace",
+
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:3.0.1": {}
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-keymap",
+        "ms-toolsai.jupyter-renderers",
+        "ms-python.black-formatter",
+        "charliermarsh.ruff",
+        "ms-python.mypy-type-checker",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+
+  "forwardPorts": [8888],
+  "portsAttributes": {
+    "8888": {
+      "label": "JupyterLab",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "postCreateCommand": "pip install pre-commit && pre-commit install",
+  "remoteUser": "root",
+  "runServices": ["ai-workspace"],
+
+  "containerEnv": {
+    "PYTHONUNBUFFERED": "1",
+    "JUPYTER_TOKEN": "dev"
+  }
+}

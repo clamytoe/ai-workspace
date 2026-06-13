@@ -1,0 +1,9 @@
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore local logs
+*.log
+
+# Keep everything else
+!README.md

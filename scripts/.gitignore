@@ -1,0 +1,19 @@
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.out
+
+# Ignore large accidental files
+*.csv
+*.json
+*.npy
+*.npz
+*.pt
+*.pth
+
+# Keep the README
+!README.md

@@ -1,0 +1,18 @@
+# Ignore Sphinx build output
+_build/
+dist/
+*.doctree
+*.pickle
+
+# Ignore temporary files
+*.tmp
+*.bak
+*~
+
+# Ignore large media accidentally dropped here
+*.mp4
+*.mov
+*.avi
+
+# Keep everything else
+!README.md
