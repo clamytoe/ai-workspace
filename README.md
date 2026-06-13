@@ -184,9 +184,17 @@ Access it at:
 http://localhost:8000
 ```
 
-## 📊 JupyterLab + TensorBoard
+## 📊 Automatic Service
+
+When the container starts, both **JupyterLab** and **TensorBoard** launch. 
+JupyterLab and TensorBoard launch automatically.
+You do not need to run `make jupyter` or `make tensorboard` unless you want to restart them manually.
+
+These services start as part of the container’s `CMD` and remain active for the lifetime of the container.
 
 ### JupyterLab  
+
+JupyterLab runs at:
 
 ```bash
 http://localhost:8888
@@ -201,6 +209,8 @@ JupyterLab serves notebooks from:
 This directory is mounted from the host via Docker Compose and contains all project notebooks.
 
 ### TensorBoard  
+
+TensorBoard runs at:
 
 ```bash
 http://localhost:6006
