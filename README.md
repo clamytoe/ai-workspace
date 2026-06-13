@@ -127,7 +127,7 @@ ai-workspace/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/clamytoe/ai-workspace
+git clone git@github.com:clamytoe/ai-workspace.git
 cd ai-workspace
 ```
 
